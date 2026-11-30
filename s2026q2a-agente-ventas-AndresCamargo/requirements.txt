@@ -1,11 +1,24 @@
+# Framework de agentes
 langchain>=1.1,<2
-langchain-openai>=1.0,<2
-langchain-mcp-adapters>=0.1.14,<1
 langgraph>=1.0,<2
-streamlit>=1.40,<2
+
+# Modelo de IA - Amazon Bedrock
+langchain-aws>=1.0,<2
+boto3>=1.35,<2
+
+# Protocolo MCP
+langchain-mcp-adapters>=0.1.14,<1
+mcp>=1.0,<2
+
+# Procesamiento de datos
 pandas>=2.2,<3
+
+# Visualizacion y exportacion
 matplotlib>=3.9,<4
 openpyxl>=3.1,<4
+
+# Configuracion
 python-dotenv>=1.0,<2
+
+# Pruebas automatizadas
 pytest>=8,<10
-mcp>=1.0,<2
