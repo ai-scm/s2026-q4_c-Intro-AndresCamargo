@@ -1,0 +1,15 @@
+[INFORMATION]
+[TITLE]ingles
+[AUTHOR]
+[SOURCE]
+[PRG]
+[FILEPATH]
+[DELAY]0
+[CD TRACK]0
+[COMMENT]Generado con faster-whisper (small, en)
+[END INFORMATION]
+[SUBTITLE]
+[COLF]&HFFFFFF,[STYLE]no,[SIZE]18,[FONT]Arial
+00:00:00.75,00:00:08.75
+Hello, this is a test for my local transcription tool. It runs inside Docker and does not use external service.
+
